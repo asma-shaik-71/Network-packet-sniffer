@@ -1,0 +1,8 @@
+{
+  "packets_per_second": 100,
+  "port_scan_threshold": 20,
+  "syn_flood_threshold": 100,
+  "suspicious_ports": [23, 135, 139, 445, 3389, 4444, 5900],
+  "time_window": 60,
+  "alert_dedup_seconds": 60
+}

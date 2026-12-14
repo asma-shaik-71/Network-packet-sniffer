@@ -1,0 +1,16 @@
+# secrets / local config - NEVER commit these
+email_config.ini
+.sniffer.key
+thresholds.json
+
+# captured data and generated reports
+data/
+reports/
+incident_report_*.txt
+
+# build output
+build/
+dist/
+*.exe
+__pycache__/
+*.pyc
